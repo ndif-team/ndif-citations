@@ -4,9 +4,9 @@
     "repo": "ARENA_materials",
     "url": "https://github.com/ARENA-education/ARENA_materials",
     "description": null,
-    "stars": 1432,
-    "forks": 946,
-    "last_commit": "2026-11-27",
+    "stars": 1450,
+    "forks": 953,
+    "last_commit": "2026-12-07",
     "archived": false,
     "is_fork": false,
     "language": "Python",
@@ -27,22 +27,22 @@
     "classification_reason": "github_dependent",
     "repo_type": "course",
     "parent_full_name": null,
-    "content_hash": "04aa76d981d8a82d",
+    "content_hash": "a20d78f871555128",
     "manual_override": false,
     "has_metadata": true,
     "has_classification": true,
     "processing_bucket": "reprocess",
     "first_seen": "2026-10-13",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "hijohnnylin",
     "repo": "neuronpedia",
     "url": "https://github.com/hijohnnylin/neuronpedia",
     "description": "open source interpretability platform 🧠",
-    "stars": 1236,
+    "stars": 1245,
     "forks": 175,
-    "last_commit": "2026-11-26",
+    "last_commit": "2026-12-04",
     "archived": false,
     "is_fork": false,
     "language": "TypeScript",
@@ -58,13 +58,13 @@
     "classification_reason": "github_dependent",
     "repo_type": "research",
     "parent_full_name": null,
-    "content_hash": "c6ae92b9b35a4ffe",
+    "content_hash": "d903b7d2901c371f",
     "manual_override": false,
     "has_metadata": true,
     "has_classification": true,
     "processing_bucket": "reprocess",
     "first_seen": "2026-06-10",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "callummcdougall",
@@ -128,7 +128,7 @@
     "has_classification": true,
     "processing_bucket": "reprocess",
     "first_seen": "2026-06-10",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "EleutherAI",
@@ -136,8 +136,8 @@
     "url": "https://github.com/EleutherAI/delphi",
     "description": "Delphi was the home of a temple to Phoebus Apollo, which famously had the inscription, 'Know Thyself.' This library lets language models know themselves through automated interpretability.",
     "stars": 285,
-    "forks": 68,
-    "last_commit": "2026-11-26",
+    "forks": 70,
+    "last_commit": "2026-12-01",
     "archived": false,
     "is_fork": false,
     "language": "Python",
@@ -152,13 +152,13 @@
     "classification_reason": "github_dependent",
     "repo_type": "research",
     "parent_full_name": null,
-    "content_hash": "4691853dcf71aad4",
+    "content_hash": "1d37f8b995004064",
     "manual_override": false,
     "has_metadata": true,
     "has_classification": true,
     "processing_bucket": "reprocess",
     "first_seen": "2026-06-10",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "TransluceAI",
@@ -186,7 +186,7 @@
     "has_classification": true,
     "processing_bucket": "reprocess",
     "first_seen": "2026-06-10",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "saprmarks",
@@ -216,7 +216,7 @@
     "has_classification": true,
     "processing_bucket": "reprocess",
     "first_seen": "2026-06-10",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "FOR-sight-ai",
@@ -261,16 +261,16 @@
     "has_classification": true,
     "processing_bucket": "reprocess",
     "first_seen": "2026-06-10",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "adamkarvonen",
     "repo": "SAEBench",
     "url": "https://github.com/adamkarvonen/SAEBench",
     "description": null,
-    "stars": 186,
-    "forks": 46,
-    "last_commit": "2026-11-21",
+    "stars": 187,
+    "forks": 47,
+    "last_commit": "2026-12-03",
     "archived": false,
     "is_fork": false,
     "language": "Python",
@@ -290,13 +290,13 @@
     "classification_reason": "github_dependent",
     "repo_type": "research",
     "parent_full_name": null,
-    "content_hash": "1462b2d1426b2df5",
+    "content_hash": "720ceb9e5183547b",
     "manual_override": false,
     "has_metadata": true,
     "has_classification": true,
     "processing_bucket": "reprocess",
     "first_seen": "2026-06-10",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "UKGovernmentBEIS",
@@ -324,7 +324,7 @@
     "has_classification": true,
     "processing_bucket": "reprocess",
     "first_seen": "2026-06-10",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "goodfire-ai",
@@ -352,7 +352,7 @@
     "has_classification": true,
     "processing_bucket": "reprocess",
     "first_seen": "2026-06-10",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "ndif-team",
@@ -386,7 +386,7 @@
     "has_classification": true,
     "processing_bucket": "reprocess",
     "first_seen": "2026-06-10",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "ExplainableML",
@@ -416,7 +416,7 @@
     "has_classification": true,
     "processing_bucket": "reprocess",
     "first_seen": "2026-06-10",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "JoshEngels",
@@ -446,7 +446,7 @@
     "has_classification": true,
     "processing_bucket": "reprocess",
     "first_seen": "2026-06-10",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "sup3rus3r",
@@ -485,7 +485,7 @@
     "has_classification": true,
     "processing_bucket": "reprocess",
     "first_seen": "2026-10-19",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "ndif-team",
@@ -494,7 +494,7 @@
     "description": "The NDIF server, which performs deep inference and serves nnsight requests remotely",
     "stars": 51,
     "forks": 18,
-    "last_commit": "2026-11-26",
+    "last_commit": "2026-12-04",
     "archived": false,
     "is_fork": false,
     "language": "Python",
@@ -513,13 +513,13 @@
     "classification_reason": "ndif_keyword_match",
     "repo_type": "research",
     "parent_full_name": null,
-    "content_hash": "44695a7462f3a185",
+    "content_hash": "e971df9019de9512",
     "manual_override": false,
     "has_metadata": true,
     "has_classification": true,
     "processing_bucket": "reprocess",
     "first_seen": "2026-10-13",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "decoderesearch",
@@ -549,7 +549,7 @@
     "has_classification": true,
     "processing_bucket": "reprocess",
     "first_seen": "2026-10-13",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "tdooms",
@@ -579,7 +579,7 @@
     "has_classification": true,
     "processing_bucket": "reprocess",
     "first_seen": "2026-06-10",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "safety-research",
@@ -609,7 +609,7 @@
     "has_classification": true,
     "processing_bucket": "reprocess",
     "first_seen": "2026-06-10",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "wollschlager",
@@ -639,7 +639,7 @@
     "has_classification": true,
     "processing_bucket": "reprocess",
     "first_seen": "2026-06-10",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "RobertCsordas",
@@ -667,7 +667,7 @@
     "has_classification": true,
     "processing_bucket": "reprocess",
     "first_seen": "2026-06-10",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "adamkarvonen",
@@ -695,7 +695,7 @@
     "has_classification": true,
     "processing_bucket": "reprocess",
     "first_seen": "2026-06-10",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "belindal",
@@ -725,7 +725,7 @@
     "has_classification": true,
     "processing_bucket": "reprocess",
     "first_seen": "2026-06-10",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "Xmaster6y",
@@ -757,7 +757,7 @@
     "has_classification": true,
     "processing_bucket": "reprocess",
     "first_seen": "2026-06-10",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "koayon",
@@ -791,7 +791,7 @@
     "has_classification": true,
     "processing_bucket": "reprocess",
     "first_seen": "2026-06-10",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "ndif-team",
@@ -800,7 +800,7 @@
     "description": null,
     "stars": 20,
     "forks": 10,
-    "last_commit": "2026-11-26",
+    "last_commit": "2026-12-01",
     "archived": false,
     "is_fork": false,
     "language": "TypeScript",
@@ -813,13 +813,13 @@
     "classification_reason": "ndif_keyword_match",
     "repo_type": "research",
     "parent_full_name": null,
-    "content_hash": "d11a2cbc9a9cb191",
+    "content_hash": "69c40aba6dd4a531",
     "manual_override": false,
     "has_metadata": true,
     "has_classification": true,
     "processing_bucket": "reprocess",
     "first_seen": "2026-06-10",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "science-of-finetuning",
@@ -847,7 +847,7 @@
     "has_classification": true,
     "processing_bucket": "reprocess",
     "first_seen": "2026-06-10",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "sfeucht",
@@ -877,7 +877,7 @@
     "has_classification": true,
     "processing_bucket": "reprocess",
     "first_seen": "2026-06-10",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "curt-tigges",
@@ -905,7 +905,7 @@
     "has_classification": true,
     "processing_bucket": "reprocess",
     "first_seen": "2026-06-10",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "johnyang101",
@@ -935,7 +935,7 @@
     "has_classification": true,
     "processing_bucket": "reprocess",
     "first_seen": "2026-06-10",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "Cadenza-Labs",
@@ -963,7 +963,7 @@
     "has_classification": true,
     "processing_bucket": "reprocess",
     "first_seen": "2026-06-10",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "DeepRCL",
@@ -999,7 +999,7 @@
     "has_classification": true,
     "processing_bucket": "reprocess",
     "first_seen": "2026-10-13",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "DanielSc4",
@@ -1029,7 +1029,7 @@
     "has_classification": true,
     "processing_bucket": "reprocess",
     "first_seen": "2026-06-10",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "kdu4108",
@@ -1059,7 +1059,7 @@
     "has_classification": true,
     "processing_bucket": "reprocess",
     "first_seen": "2026-06-10",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "yzp11",
@@ -1089,7 +1089,7 @@
     "has_classification": true,
     "processing_bucket": "reprocess",
     "first_seen": "2026-06-10",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "Butanium",
@@ -1123,7 +1123,7 @@
     "has_classification": true,
     "processing_bucket": "reprocess",
     "first_seen": "2026-06-10",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "MaheepChaudhary",
@@ -1158,7 +1158,7 @@
     "has_classification": true,
     "processing_bucket": "reprocess",
     "first_seen": "2026-06-10",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "jkminder",
@@ -1188,7 +1188,7 @@
     "has_classification": true,
     "processing_bucket": "reprocess",
     "first_seen": "2026-06-10",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "joelburget",
@@ -1221,7 +1221,7 @@
     "has_classification": true,
     "processing_bucket": "reprocess",
     "first_seen": "2026-06-10",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "obvslib",
@@ -1249,7 +1249,7 @@
     "has_classification": true,
     "processing_bucket": "reprocess",
     "first_seen": "2026-06-10",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "kureha-yamaguchi",
@@ -1295,7 +1295,7 @@
     "has_classification": true,
     "processing_bucket": "reprocess",
     "first_seen": "2026-06-10",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "EmilRyd",
@@ -1323,7 +1323,7 @@
     "has_classification": true,
     "processing_bucket": "reprocess",
     "first_seen": "2026-06-10",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "UKPLab",
@@ -1351,7 +1351,7 @@
     "has_classification": true,
     "processing_bucket": "reprocess",
     "first_seen": "2026-10-13",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "DavidUdell",
@@ -1392,7 +1392,7 @@
     "has_classification": true,
     "processing_bucket": "reprocess",
     "first_seen": "2026-06-10",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "facebookresearch",
@@ -1422,7 +1422,7 @@
     "has_classification": true,
     "processing_bucket": "reprocess",
     "first_seen": "2026-06-10",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "canrager",
@@ -1452,7 +1452,7 @@
     "has_classification": true,
     "processing_bucket": "reprocess",
     "first_seen": "2026-06-10",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "hijohnnylin",
@@ -1480,7 +1480,7 @@
     "has_classification": true,
     "processing_bucket": "reprocess",
     "first_seen": "2026-06-10",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "juand-r",
@@ -1511,7 +1511,7 @@
     "has_classification": true,
     "processing_bucket": "reprocess",
     "first_seen": "2026-06-10",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "loganriggs",
@@ -1539,7 +1539,7 @@
     "has_classification": true,
     "processing_bucket": "reprocess",
     "first_seen": "2026-06-10",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "lucyfarnik",
@@ -1569,7 +1569,7 @@
     "has_classification": true,
     "processing_bucket": "reprocess",
     "first_seen": "2026-06-10",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "sharanry",
@@ -1599,7 +1599,7 @@
     "has_classification": true,
     "processing_bucket": "reprocess",
     "first_seen": "2026-06-10",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "alphavector",
@@ -1627,7 +1627,7 @@
     "has_classification": true,
     "processing_bucket": "reprocess",
     "first_seen": "2026-06-10",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "efarrell1",
@@ -1655,7 +1655,7 @@
     "has_classification": true,
     "processing_bucket": "reprocess",
     "first_seen": "2026-06-10",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "jcoombes",
@@ -1683,7 +1683,7 @@
     "has_classification": true,
     "processing_bucket": "reprocess",
     "first_seen": "2026-06-10",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "jkminder",
@@ -1711,7 +1711,7 @@
     "has_classification": true,
     "processing_bucket": "reprocess",
     "first_seen": "2026-06-10",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "pleask",
@@ -1739,7 +1739,7 @@
     "has_classification": true,
     "processing_bucket": "reprocess",
     "first_seen": "2026-06-10",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "redwoodresearch",
@@ -1767,7 +1767,7 @@
     "has_classification": true,
     "processing_bucket": "new",
     "first_seen": "2026-10-13",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "MaheepChaudhary",
@@ -1797,7 +1797,7 @@
     "has_classification": true,
     "processing_bucket": "reprocess",
     "first_seen": "2026-06-10",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "MikolajSzawerda",
@@ -1832,7 +1832,7 @@
     "has_classification": true,
     "processing_bucket": "reprocess",
     "first_seen": "2026-06-10",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "safety-research",
@@ -1860,7 +1860,7 @@
     "has_classification": true,
     "processing_bucket": "new",
     "first_seen": "2026-06-10",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "vminvsky",
@@ -1890,7 +1890,7 @@
     "has_classification": true,
     "processing_bucket": "reprocess",
     "first_seen": "2026-06-10",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "Gusanidas",
@@ -1918,7 +1918,7 @@
     "has_classification": true,
     "processing_bucket": "reprocess",
     "first_seen": "2026-06-10",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "redwoodresearch",
@@ -1946,7 +1946,7 @@
     "has_classification": true,
     "processing_bucket": "reprocess",
     "first_seen": "2026-10-13",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "aalok-sathe",
@@ -2004,7 +2004,7 @@
     "has_classification": true,
     "processing_bucket": "reprocess",
     "first_seen": "2026-06-10",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "cadentj",
@@ -2032,7 +2032,7 @@
     "has_classification": true,
     "processing_bucket": "reprocess",
     "first_seen": "2026-06-10",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "danibalcells",
@@ -2060,7 +2060,7 @@
     "has_classification": true,
     "processing_bucket": "reprocess",
     "first_seen": "2026-06-10",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "Lyn4ever29",
@@ -2088,7 +2088,7 @@
     "has_classification": true,
     "processing_bucket": "reprocess",
     "first_seen": "2026-06-10",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "adamkarvonen",
@@ -2116,7 +2116,7 @@
     "has_classification": true,
     "processing_bucket": "reprocess",
     "first_seen": "2026-06-10",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "cadentj",
@@ -2144,7 +2144,7 @@
     "has_classification": true,
     "processing_bucket": "reprocess",
     "first_seen": "2026-06-10",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "canrager",
@@ -2172,7 +2172,7 @@
     "has_classification": true,
     "processing_bucket": "reprocess",
     "first_seen": "2026-06-10",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "carlomarxdk",
@@ -2181,7 +2181,7 @@
     "description": "A research project on competing notions of truth in large language models.",
     "stars": 2,
     "forks": 0,
-    "last_commit": "2026-10-28",
+    "last_commit": "2026-12-03",
     "archived": false,
     "is_fork": false,
     "language": "Python",
@@ -2207,13 +2207,13 @@
     "classification_reason": "github_dependent",
     "repo_type": "research",
     "parent_full_name": null,
-    "content_hash": "bbf1e1131f852991",
+    "content_hash": "1eba088e7ecb6060",
     "manual_override": false,
     "has_metadata": true,
     "has_classification": true,
     "processing_bucket": "reprocess",
     "first_seen": "2026-06-10",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "charlieoneill11",
@@ -2241,7 +2241,7 @@
     "has_classification": true,
     "processing_bucket": "reprocess",
     "first_seen": "2026-06-10",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "cma1114",
@@ -2269,7 +2269,7 @@
     "has_classification": true,
     "processing_bucket": "reprocess",
     "first_seen": "2026-06-10",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "DanielSc4",
@@ -2299,7 +2299,7 @@
     "has_classification": true,
     "processing_bucket": "reprocess",
     "first_seen": "2026-06-10",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "gucioopielka",
@@ -2329,7 +2329,7 @@
     "has_classification": true,
     "processing_bucket": "reprocess",
     "first_seen": "2026-06-10",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "JacksonKaunismaa",
@@ -2359,7 +2359,7 @@
     "has_classification": true,
     "processing_bucket": "new",
     "first_seen": "2026-06-10",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "loftusa",
@@ -2387,7 +2387,7 @@
     "has_classification": true,
     "processing_bucket": "reprocess",
     "first_seen": "2026-06-10",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "Lucent-Financial-Group",
@@ -2396,7 +2396,7 @@
     "description": "F# implementation of DBSP for .NET 10",
     "stars": 2,
     "forks": 1,
-    "last_commit": "2026-11-25",
+    "last_commit": "2026-12-06",
     "archived": false,
     "is_fork": false,
     "language": "TypeScript",
@@ -2411,13 +2411,13 @@
     "classification_reason": "github_dependent",
     "repo_type": "research",
     "parent_full_name": null,
-    "content_hash": "d2a6e9110360bbc0",
+    "content_hash": "372f05c46a37bce1",
     "manual_override": false,
     "has_metadata": true,
     "has_classification": true,
     "processing_bucket": "reprocess",
     "first_seen": "2026-10-13",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "Madjakul",
@@ -2454,7 +2454,7 @@
     "has_classification": true,
     "processing_bucket": "reprocess",
     "first_seen": "2026-06-10",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "magikarp01",
@@ -2482,7 +2482,7 @@
     "has_classification": true,
     "processing_bucket": "reprocess",
     "first_seen": "2026-06-10",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "AmirSahrani",
@@ -2510,7 +2510,7 @@
     "has_classification": true,
     "processing_bucket": "reprocess",
     "first_seen": "2026-06-10",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "AnnemetteBP",
@@ -2538,7 +2538,7 @@
     "has_classification": true,
     "processing_bucket": "reprocess",
     "first_seen": "2026-06-10",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "AsteroidHunter",
@@ -2572,7 +2572,7 @@
     "has_classification": true,
     "processing_bucket": "reprocess",
     "first_seen": "2026-06-10",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "atlaie",
@@ -2600,7 +2600,7 @@
     "has_classification": true,
     "processing_bucket": "reprocess",
     "first_seen": "2026-06-10",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "canrager",
@@ -2628,7 +2628,7 @@
     "has_classification": true,
     "processing_bucket": "reprocess",
     "first_seen": "2026-06-10",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "chris-pinier",
@@ -2637,7 +2637,7 @@
     "description": null,
     "stars": 1,
     "forks": 4,
-    "last_commit": "2026-10-14",
+    "last_commit": "2026-12-03",
     "archived": false,
     "is_fork": false,
     "language": "Jupyter Notebook",
@@ -2652,13 +2652,13 @@
     "classification_reason": "github_dependent",
     "repo_type": "research",
     "parent_full_name": null,
-    "content_hash": "4515e01b4d7ea5a0",
+    "content_hash": "720ceb9e5183547b",
     "manual_override": false,
     "has_metadata": true,
     "has_classification": true,
     "processing_bucket": "reprocess",
     "first_seen": "2026-06-10",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "dashstander",
@@ -2686,7 +2686,7 @@
     "has_classification": true,
     "processing_bucket": "reprocess",
     "first_seen": "2026-06-10",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "EIDOSLAB",
@@ -2717,7 +2717,7 @@
     "has_classification": true,
     "processing_bucket": "reprocess",
     "first_seen": "2026-06-10",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "FergusFettes",
@@ -2745,7 +2745,7 @@
     "has_classification": true,
     "processing_bucket": "reprocess",
     "first_seen": "2026-06-10",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "FlexCode29",
@@ -2775,7 +2775,7 @@
     "has_classification": true,
     "processing_bucket": "reprocess",
     "first_seen": "2026-06-10",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "hectorxm25",
@@ -2803,7 +2803,7 @@
     "has_classification": true,
     "processing_bucket": "reprocess",
     "first_seen": "2026-06-10",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "JacksonKaunismaa",
@@ -2834,7 +2834,7 @@
     "has_classification": true,
     "processing_bucket": "new",
     "first_seen": "2026-06-10",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "juand-r",
@@ -2865,7 +2865,7 @@
     "has_classification": true,
     "processing_bucket": "reprocess",
     "first_seen": "2026-06-10",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "kisate",
@@ -2893,7 +2893,7 @@
     "has_classification": true,
     "processing_bucket": "reprocess",
     "first_seen": "2026-06-10",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "kuehn-lars",
@@ -2921,7 +2921,7 @@
     "has_classification": true,
     "processing_bucket": "reprocess",
     "first_seen": "2026-06-10",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "lccqqqqq",
@@ -2949,7 +2949,7 @@
     "has_classification": true,
     "processing_bucket": "reprocess",
     "first_seen": "2026-06-10",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "lmb-freiburg",
@@ -2987,7 +2987,7 @@
     "has_classification": true,
     "processing_bucket": "reprocess",
     "first_seen": "2026-06-10",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "man-shar",
@@ -3015,7 +3015,7 @@
     "has_classification": true,
     "processing_bucket": "reprocess",
     "first_seen": "2026-06-10",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "migerovitch",
@@ -3046,7 +3046,7 @@
     "has_classification": true,
     "processing_bucket": "reprocess",
     "first_seen": "2026-06-10",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "muherng",
@@ -3076,7 +3076,7 @@
     "has_classification": true,
     "processing_bucket": "reprocess",
     "first_seen": "2026-06-10",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "nqgl",
@@ -3104,35 +3104,7 @@
     "has_classification": true,
     "processing_bucket": "reprocess",
     "first_seen": "2026-06-10",
-    "last_seen": "2026-11-27"
-  },
-  {
-    "owner": "parsed-labs",
-    "repo": "sae-training",
-    "url": "https://github.com/parsed-labs/sae-training",
-    "description": "Pipeline for training SAEs",
-    "stars": 1,
-    "forks": 0,
-    "last_commit": "2025-02-23",
-    "archived": false,
-    "is_fork": false,
-    "language": "Jupyter Notebook",
-    "license": null,
-    "topics": [],
-    "readme_arxiv_ids": [],
-    "linked_paper_url": null,
-    "linked_paper_tier": null,
-    "category": "uses_nnsight",
-    "classification_reason": "github_dependent",
-    "repo_type": "experiment",
-    "parent_full_name": null,
-    "content_hash": "a086307d55296efa",
-    "manual_override": false,
-    "has_metadata": true,
-    "has_classification": true,
-    "processing_bucket": "reprocess",
-    "first_seen": "2026-06-10",
-    "last_seen": "2026-10-13"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "shreyansjainn",
@@ -3160,7 +3132,7 @@
     "has_classification": true,
     "processing_bucket": "reprocess",
     "first_seen": "2026-06-10",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "TalibKhweled",
@@ -3188,7 +3160,7 @@
     "has_classification": true,
     "processing_bucket": "reprocess",
     "first_seen": "2026-06-10",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "tatami-galaxy",
@@ -3216,7 +3188,7 @@
     "has_classification": true,
     "processing_bucket": "reprocess",
     "first_seen": "2026-06-10",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "viktorvesely",
@@ -3244,7 +3216,7 @@
     "has_classification": true,
     "processing_bucket": "reprocess",
     "first_seen": "2026-06-10",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "xocelyk",
@@ -3272,7 +3244,7 @@
     "has_classification": true,
     "processing_bucket": "new",
     "first_seen": "2026-10-13",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "yulonglin",
@@ -3300,7 +3272,7 @@
     "has_classification": true,
     "processing_bucket": "reprocess",
     "first_seen": "2026-06-10",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "4gatepylon",
@@ -3331,7 +3303,7 @@
     "has_classification": true,
     "processing_bucket": "reprocess",
     "first_seen": "2026-06-10",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "5uru",
@@ -3359,7 +3331,7 @@
     "has_classification": true,
     "processing_bucket": "reprocess",
     "first_seen": "2026-06-10",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "7vik",
@@ -3387,7 +3359,7 @@
     "has_classification": true,
     "processing_bucket": "reprocess",
     "first_seen": "2026-06-10",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "84rt",
@@ -3417,7 +3389,7 @@
     "has_classification": true,
     "processing_bucket": "reprocess",
     "first_seen": "2026-06-10",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "AanshSamyani",
@@ -3445,7 +3417,7 @@
     "has_classification": true,
     "processing_bucket": "reprocess",
     "first_seen": "2026-06-10",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "aaron-sandoval",
@@ -3475,7 +3447,7 @@
     "has_classification": true,
     "processing_bucket": "reprocess",
     "first_seen": "2026-06-10",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "abibalimi",
@@ -3506,7 +3478,7 @@
     "has_classification": true,
     "processing_bucket": "reprocess",
     "first_seen": "2026-06-10",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "adamimos",
@@ -3534,7 +3506,7 @@
     "has_classification": true,
     "processing_bucket": "reprocess",
     "first_seen": "2026-06-10",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "ahmedmahmud",
@@ -3562,7 +3534,7 @@
     "has_classification": true,
     "processing_bucket": "reprocess",
     "first_seen": "2026-06-10",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "aiml-sdu",
@@ -3592,7 +3564,7 @@
     "has_classification": true,
     "processing_bucket": "new",
     "first_seen": "2026-11-27",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "akul-sethi",
@@ -3620,7 +3592,7 @@
     "has_classification": true,
     "processing_bucket": "reprocess",
     "first_seen": "2026-06-10",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "AlexanderGetka-cbica",
@@ -3648,7 +3620,7 @@
     "has_classification": true,
     "processing_bucket": "reprocess",
     "first_seen": "2026-06-10",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "AndersWoodruff",
@@ -3679,7 +3651,7 @@
     "has_classification": true,
     "processing_bucket": "reprocess",
     "first_seen": "2026-06-10",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "AntonKorznikov",
@@ -3707,7 +3679,7 @@
     "has_classification": true,
     "processing_bucket": "reprocess",
     "first_seen": "2026-06-10",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "aokellermann",
@@ -3738,7 +3710,7 @@
     "has_classification": true,
     "processing_bucket": "reprocess",
     "first_seen": "2026-06-10",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "archive-jgf",
@@ -3766,7 +3738,7 @@
     "has_classification": true,
     "processing_bucket": "reprocess",
     "first_seen": "2026-06-10",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "Arrrlex",
@@ -3794,7 +3766,7 @@
     "has_classification": true,
     "processing_bucket": "reprocess",
     "first_seen": "2026-06-10",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "atharvanihalani",
@@ -3825,7 +3797,7 @@
     "has_classification": true,
     "processing_bucket": "reprocess",
     "first_seen": "2026-06-10",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "atlaie",
@@ -3853,7 +3825,7 @@
     "has_classification": true,
     "processing_bucket": "reprocess",
     "first_seen": "2026-06-10",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "bell-boy",
@@ -3881,7 +3853,7 @@
     "has_classification": true,
     "processing_bucket": "reprocess",
     "first_seen": "2026-06-10",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "benvigano",
@@ -3909,7 +3881,7 @@
     "has_classification": true,
     "processing_bucket": "reprocess",
     "first_seen": "2026-06-10",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "BerkeArgin",
@@ -3937,7 +3909,7 @@
     "has_classification": true,
     "processing_bucket": "reprocess",
     "first_seen": "2026-06-10",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "cadentj",
@@ -3965,7 +3937,7 @@
     "has_classification": true,
     "processing_bucket": "reprocess",
     "first_seen": "2026-06-10",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "cadentj",
@@ -3993,35 +3965,7 @@
     "has_classification": true,
     "processing_bucket": "reprocess",
     "first_seen": "2026-06-10",
-    "last_seen": "2026-11-27"
-  },
-  {
-    "owner": "cadentj",
-    "repo": "nnsight-docs",
-    "url": "https://github.com/cadentj/nnsight-docs",
-    "description": null,
-    "stars": 0,
-    "forks": 0,
-    "last_commit": "2023-11-05",
-    "archived": false,
-    "is_fork": false,
-    "language": "Jupyter Notebook",
-    "license": null,
-    "topics": [],
-    "readme_arxiv_ids": [],
-    "linked_paper_url": null,
-    "linked_paper_tier": null,
-    "category": "uses_nnsight",
-    "classification_reason": "github_dependent",
-    "repo_type": "experiment",
-    "parent_full_name": null,
-    "content_hash": "f8cca0499fb380eb",
-    "manual_override": false,
-    "has_metadata": true,
-    "has_classification": true,
-    "processing_bucket": "reprocess",
-    "first_seen": "2026-06-10",
-    "last_seen": "2026-10-19"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "cadentj",
@@ -4049,7 +3993,7 @@
     "has_classification": true,
     "processing_bucket": "reprocess",
     "first_seen": "2026-06-10",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "canrager",
@@ -4077,7 +4021,7 @@
     "has_classification": true,
     "processing_bucket": "reprocess",
     "first_seen": "2026-06-10",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "canrager",
@@ -4105,7 +4049,7 @@
     "has_classification": true,
     "processing_bucket": "reprocess",
     "first_seen": "2026-06-10",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "CarlosGIbanez",
@@ -4133,7 +4077,7 @@
     "has_classification": true,
     "processing_bucket": "new",
     "first_seen": "2026-10-13",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "chapll",
@@ -4161,7 +4105,7 @@
     "has_classification": true,
     "processing_bucket": "new",
     "first_seen": "2026-11-27",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "chloeli-15",
@@ -4189,7 +4133,7 @@
     "has_classification": true,
     "processing_bucket": "reprocess",
     "first_seen": "2026-06-10",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "cicero-im",
@@ -4217,7 +4161,7 @@
     "has_classification": true,
     "processing_bucket": "reprocess",
     "first_seen": "2026-06-10",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "ClaireBookworm",
@@ -4245,7 +4189,7 @@
     "has_classification": true,
     "processing_bucket": "reprocess",
     "first_seen": "2026-06-10",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "collijk",
@@ -4273,7 +4217,7 @@
     "has_classification": true,
     "processing_bucket": "reprocess",
     "first_seen": "2026-06-10",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "danielmccannsayles",
@@ -4301,7 +4245,7 @@
     "has_classification": true,
     "processing_bucket": "reprocess",
     "first_seen": "2026-06-10",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "dashstander",
@@ -4329,7 +4273,7 @@
     "has_classification": true,
     "processing_bucket": "reprocess",
     "first_seen": "2026-06-10",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "DennwsLee",
@@ -4359,7 +4303,7 @@
     "has_classification": true,
     "processing_bucket": "reprocess",
     "first_seen": "2026-06-10",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "devishraq",
@@ -4387,7 +4331,7 @@
     "has_classification": true,
     "processing_bucket": "new",
     "first_seen": "2026-10-13",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "DGeisz",
@@ -4415,7 +4359,7 @@
     "has_classification": true,
     "processing_bucket": "reprocess",
     "first_seen": "2026-06-10",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "DGeisz",
@@ -4443,7 +4387,7 @@
     "has_classification": true,
     "processing_bucket": "reprocess",
     "first_seen": "2026-06-10",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "dislovelhl",
@@ -4474,7 +4418,7 @@
     "has_classification": true,
     "processing_bucket": "new",
     "first_seen": "2026-10-13",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "ebalp",
@@ -4502,7 +4446,7 @@
     "has_classification": true,
     "processing_bucket": "reprocess",
     "first_seen": "2026-06-10",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "edithvillegas",
@@ -4530,7 +4474,7 @@
     "has_classification": true,
     "processing_bucket": "reprocess",
     "first_seen": "2026-06-10",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "edtallison",
@@ -4561,7 +4505,7 @@
     "has_classification": true,
     "processing_bucket": "reprocess",
     "first_seen": "2026-06-10",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "Eugleo",
@@ -4589,7 +4533,7 @@
     "has_classification": true,
     "processing_bucket": "reprocess",
     "first_seen": "2026-06-10",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "FergusFettes",
@@ -4617,7 +4561,7 @@
     "has_classification": true,
     "processing_bucket": "reprocess",
     "first_seen": "2026-06-10",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "FPIEDRAH-BU",
@@ -4645,7 +4589,7 @@
     "has_classification": true,
     "processing_bucket": "reprocess",
     "first_seen": "2026-06-10",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "FrogAndCranberries",
@@ -4675,7 +4619,7 @@
     "has_classification": true,
     "processing_bucket": "reprocess",
     "first_seen": "2026-06-10",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "GaganaMD",
@@ -4705,7 +4649,7 @@
     "has_classification": true,
     "processing_bucket": "new",
     "first_seen": "2026-11-27",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "Gattocrucco",
@@ -4736,7 +4680,7 @@
     "has_classification": true,
     "processing_bucket": "reprocess",
     "first_seen": "2026-06-10",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "gitary",
@@ -4764,7 +4708,7 @@
     "has_classification": true,
     "processing_bucket": "reprocess",
     "first_seen": "2026-06-10",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "gitary",
@@ -4794,7 +4738,7 @@
     "has_classification": true,
     "processing_bucket": "reprocess",
     "first_seen": "2026-06-10",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "gitary",
@@ -4822,7 +4766,7 @@
     "has_classification": true,
     "processing_bucket": "reprocess",
     "first_seen": "2026-06-10",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "gitary",
@@ -4853,7 +4797,7 @@
     "has_classification": true,
     "processing_bucket": "reprocess",
     "first_seen": "2026-06-10",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "GlacierEQ",
@@ -4881,7 +4825,7 @@
     "has_classification": true,
     "processing_bucket": "reprocess",
     "first_seen": "2026-06-10",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "good-epic",
@@ -4909,7 +4853,7 @@
     "has_classification": true,
     "processing_bucket": "reprocess",
     "first_seen": "2026-06-10",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "HassenAissa",
@@ -4937,7 +4881,7 @@
     "has_classification": true,
     "processing_bucket": "reprocess",
     "first_seen": "2026-06-10",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "iakshay",
@@ -4965,7 +4909,7 @@
     "has_classification": true,
     "processing_bucket": "reprocess",
     "first_seen": "2026-06-10",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "IMMachinations",
@@ -4993,7 +4937,7 @@
     "has_classification": true,
     "processing_bucket": "reprocess",
     "first_seen": "2026-06-10",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "impactyogi",
@@ -5026,7 +4970,7 @@
     "has_classification": true,
     "processing_bucket": "new",
     "first_seen": "2026-11-27",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "ipdimitrov",
@@ -5054,7 +4998,7 @@
     "has_classification": true,
     "processing_bucket": "reprocess",
     "first_seen": "2026-06-10",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "jacobcd52",
@@ -5082,7 +5026,7 @@
     "has_classification": true,
     "processing_bucket": "reprocess",
     "first_seen": "2026-06-10",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "jacobcd52",
@@ -5115,7 +5059,7 @@
     "has_classification": true,
     "processing_bucket": "reprocess",
     "first_seen": "2026-06-10",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "jacobcd52",
@@ -5148,7 +5092,7 @@
     "has_classification": true,
     "processing_bucket": "reprocess",
     "first_seen": "2026-06-10",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "jacobcd52",
@@ -5176,7 +5120,7 @@
     "has_classification": true,
     "processing_bucket": "reprocess",
     "first_seen": "2026-06-10",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "jamesyc23",
@@ -5206,7 +5150,7 @@
     "has_classification": true,
     "processing_bucket": "reprocess",
     "first_seen": "2026-06-10",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "jasonrichdarmawan",
@@ -5234,7 +5178,7 @@
     "has_classification": true,
     "processing_bucket": "reprocess",
     "first_seen": "2026-06-10",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "jaysonleon",
@@ -5262,7 +5206,7 @@
     "has_classification": true,
     "processing_bucket": "reprocess",
     "first_seen": "2026-06-10",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "Jim-Maar",
@@ -5293,35 +5237,7 @@
     "has_classification": true,
     "processing_bucket": "reprocess",
     "first_seen": "2026-06-10",
-    "last_seen": "2026-11-27"
-  },
-  {
-    "owner": "Jiyuan-Tan",
-    "repo": "Multi_Variable_Causal_Abstraction",
-    "url": "https://github.com/Jiyuan-Tan/Multi_Variable_Causal_Abstraction",
-    "description": null,
-    "stars": 0,
-    "forks": 0,
-    "last_commit": "2026-09-16",
-    "archived": false,
-    "is_fork": false,
-    "language": "Jupyter Notebook",
-    "license": null,
-    "topics": [],
-    "readme_arxiv_ids": [],
-    "linked_paper_url": null,
-    "linked_paper_tier": null,
-    "category": "uses_nnsight",
-    "classification_reason": "github_dependent",
-    "repo_type": "experiment",
-    "parent_full_name": null,
-    "content_hash": "e037a19c2ea94bac",
-    "manual_override": false,
-    "has_metadata": true,
-    "has_classification": true,
-    "processing_bucket": "reprocess",
-    "first_seen": "2026-06-10",
-    "last_seen": "2026-10-19"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "jkhouja",
@@ -5349,7 +5265,7 @@
     "has_classification": true,
     "processing_bucket": "reprocess",
     "first_seen": "2026-06-10",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "joanvelja",
@@ -5379,7 +5295,7 @@
     "has_classification": true,
     "processing_bucket": "reprocess",
     "first_seen": "2026-06-10",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "jrh-mann",
@@ -5407,7 +5323,7 @@
     "has_classification": true,
     "processing_bucket": "new",
     "first_seen": "2026-11-27",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "jrh-mann",
@@ -5435,7 +5351,7 @@
     "has_classification": true,
     "processing_bucket": "new",
     "first_seen": "2026-11-27",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "jrh-mann",
@@ -5463,7 +5379,7 @@
     "has_classification": true,
     "processing_bucket": "new",
     "first_seen": "2026-11-27",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "jrh-mann",
@@ -5491,7 +5407,7 @@
     "has_classification": true,
     "processing_bucket": "new",
     "first_seen": "2026-11-27",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "jrh-mann",
@@ -5519,7 +5435,7 @@
     "has_classification": true,
     "processing_bucket": "new",
     "first_seen": "2026-11-27",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "jrh-mann",
@@ -5547,7 +5463,7 @@
     "has_classification": true,
     "processing_bucket": "new",
     "first_seen": "2026-11-27",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "jrh-mann",
@@ -5575,7 +5491,7 @@
     "has_classification": true,
     "processing_bucket": "new",
     "first_seen": "2026-11-27",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "jrh-mann",
@@ -5603,7 +5519,7 @@
     "has_classification": true,
     "processing_bucket": "new",
     "first_seen": "2026-11-27",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "JuhanPauklin",
@@ -5631,7 +5547,7 @@
     "has_classification": true,
     "processing_bucket": "reprocess",
     "first_seen": "2026-06-10",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "kenjinp",
@@ -5659,7 +5575,7 @@
     "has_classification": true,
     "processing_bucket": "reprocess",
     "first_seen": "2026-06-10",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "khalid-alim",
@@ -5687,7 +5603,7 @@
     "has_classification": true,
     "processing_bucket": "reprocess",
     "first_seen": "2026-06-10",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "lccqqqqq",
@@ -5715,7 +5631,7 @@
     "has_classification": true,
     "processing_bucket": "reprocess",
     "first_seen": "2026-06-10",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "lccqqqqq",
@@ -5743,7 +5659,7 @@
     "has_classification": true,
     "processing_bucket": "reprocess",
     "first_seen": "2026-06-10",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "leogagnon",
@@ -5771,7 +5687,7 @@
     "has_classification": true,
     "processing_bucket": "reprocess",
     "first_seen": "2026-06-10",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "loftusa",
@@ -5799,7 +5715,7 @@
     "has_classification": true,
     "processing_bucket": "reprocess",
     "first_seen": "2026-06-10",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "loftusa",
@@ -5827,7 +5743,7 @@
     "has_classification": true,
     "processing_bucket": "reprocess",
     "first_seen": "2026-06-10",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "lrfreeman",
@@ -5855,7 +5771,7 @@
     "has_classification": true,
     "processing_bucket": "reprocess",
     "first_seen": "2026-06-10",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "LukeSamkharadze",
@@ -5883,7 +5799,7 @@
     "has_classification": true,
     "processing_bucket": "reprocess",
     "first_seen": "2026-06-10",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "magikarp01",
@@ -5911,7 +5827,7 @@
     "has_classification": true,
     "processing_bucket": "reprocess",
     "first_seen": "2026-06-10",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "MagriniGabriele",
@@ -5939,7 +5855,7 @@
     "has_classification": true,
     "processing_bucket": "new",
     "first_seen": "2026-06-10",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "MaheepChaudhary",
@@ -5967,7 +5883,7 @@
     "has_classification": true,
     "processing_bucket": "reprocess",
     "first_seen": "2026-06-10",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "marbinner",
@@ -5995,7 +5911,7 @@
     "has_classification": true,
     "processing_bucket": "reprocess",
     "first_seen": "2026-06-10",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "Matthew-Jennings",
@@ -6025,7 +5941,7 @@
     "has_classification": true,
     "processing_bucket": "reprocess",
     "first_seen": "2026-06-10",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "mfrisch3",
@@ -6053,7 +5969,7 @@
     "has_classification": true,
     "processing_bucket": "reprocess",
     "first_seen": "2026-06-10",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "MichaelRipa",
@@ -6081,7 +5997,7 @@
     "has_classification": true,
     "processing_bucket": "reprocess",
     "first_seen": "2026-06-10",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "Mushrimpy",
@@ -6109,7 +6025,7 @@
     "has_classification": true,
     "processing_bucket": "reprocess",
     "first_seen": "2026-06-10",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "na-naina",
@@ -6137,7 +6053,7 @@
     "has_classification": true,
     "processing_bucket": "reprocess",
     "first_seen": "2026-06-10",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "na-naina",
@@ -6165,7 +6081,7 @@
     "has_classification": true,
     "processing_bucket": "reprocess",
     "first_seen": "2026-06-10",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "nikozhuk",
@@ -6193,7 +6109,7 @@
     "has_classification": true,
     "processing_bucket": "new",
     "first_seen": "2026-06-10",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "nottonofclay",
@@ -6221,7 +6137,7 @@
     "has_classification": true,
     "processing_bucket": "reprocess",
     "first_seen": "2026-06-10",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "nuprl",
@@ -6251,7 +6167,7 @@
     "has_classification": true,
     "processing_bucket": "reprocess",
     "first_seen": "2026-06-10",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "olliematthews",
@@ -6281,7 +6197,7 @@
     "has_classification": true,
     "processing_bucket": "reprocess",
     "first_seen": "2026-06-10",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "OmarMohammed88",
@@ -6309,7 +6225,7 @@
     "has_classification": true,
     "processing_bucket": "reprocess",
     "first_seen": "2026-06-10",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "oscaryas",
@@ -6339,7 +6255,7 @@
     "has_classification": true,
     "processing_bucket": "reprocess",
     "first_seen": "2026-06-10",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "Parabrele",
@@ -6367,7 +6283,7 @@
     "has_classification": true,
     "processing_bucket": "reprocess",
     "first_seen": "2026-06-10",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "Parabrele",
@@ -6395,35 +6311,7 @@
     "has_classification": true,
     "processing_bucket": "reprocess",
     "first_seen": "2026-06-10",
-    "last_seen": "2026-11-27"
-  },
-  {
-    "owner": "parsed-labs",
-    "repo": "probes",
-    "url": "https://github.com/parsed-labs/probes",
-    "description": "Probes for specific concepts",
-    "stars": 0,
-    "forks": 0,
-    "last_commit": "2025-03-14",
-    "archived": false,
-    "is_fork": false,
-    "language": "HTML",
-    "license": null,
-    "topics": [],
-    "readme_arxiv_ids": [],
-    "linked_paper_url": null,
-    "linked_paper_tier": null,
-    "category": "uses_nnsight",
-    "classification_reason": "github_dependent",
-    "repo_type": "experiment",
-    "parent_full_name": null,
-    "content_hash": "9b65d77a47f7c801",
-    "manual_override": false,
-    "has_metadata": true,
-    "has_classification": true,
-    "processing_bucket": "reprocess",
-    "first_seen": "2026-06-10",
-    "last_seen": "2026-10-13"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "passionInfinite",
@@ -6451,7 +6339,7 @@
     "has_classification": true,
     "processing_bucket": "new",
     "first_seen": "2026-11-27",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "photonshi",
@@ -6479,7 +6367,7 @@
     "has_classification": true,
     "processing_bucket": "reprocess",
     "first_seen": "2026-06-10",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "Reality2byte",
@@ -6509,7 +6397,7 @@
     "has_classification": true,
     "processing_bucket": "reprocess",
     "first_seen": "2026-06-10",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "rhite-tech",
@@ -6539,7 +6427,7 @@
     "has_classification": true,
     "processing_bucket": "reprocess",
     "first_seen": "2026-06-10",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "sabazm",
@@ -6567,7 +6455,7 @@
     "has_classification": true,
     "processing_bucket": "reprocess",
     "first_seen": "2026-06-10",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "Samusasuke",
@@ -6597,7 +6485,7 @@
     "has_classification": true,
     "processing_bucket": "reprocess",
     "first_seen": "2026-06-10",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "sebastian-sosa",
@@ -6625,7 +6513,7 @@
     "has_classification": true,
     "processing_bucket": "reprocess",
     "first_seen": "2026-06-10",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "sgovil5",
@@ -6653,7 +6541,7 @@
     "has_classification": true,
     "processing_bucket": "reprocess",
     "first_seen": "2026-06-10",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "shailu1309",
@@ -6684,7 +6572,7 @@
     "has_classification": true,
     "processing_bucket": "new",
     "first_seen": "2026-10-13",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "skysneakers",
@@ -6712,7 +6600,7 @@
     "has_classification": true,
     "processing_bucket": "reprocess",
     "first_seen": "2026-06-10",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "slinkp",
@@ -6740,7 +6628,7 @@
     "has_classification": true,
     "processing_bucket": "reprocess",
     "first_seen": "2026-06-10",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "SomBagchi",
@@ -6768,7 +6656,7 @@
     "has_classification": true,
     "processing_bucket": "reprocess",
     "first_seen": "2026-06-10",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "spfaul",
@@ -6796,7 +6684,7 @@
     "has_classification": true,
     "processing_bucket": "reprocess",
     "first_seen": "2026-06-10",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "sterfd",
@@ -6826,7 +6714,7 @@
     "has_classification": true,
     "processing_bucket": "reprocess",
     "first_seen": "2026-06-10",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "submarat",
@@ -6856,7 +6744,7 @@
     "has_classification": true,
     "processing_bucket": "reprocess",
     "first_seen": "2026-06-10",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "submitter123",
@@ -6884,7 +6772,7 @@
     "has_classification": true,
     "processing_bucket": "reprocess",
     "first_seen": "2026-06-10",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "suspiciousleaf",
@@ -6914,7 +6802,7 @@
     "has_classification": true,
     "processing_bucket": "reprocess",
     "first_seen": "2026-06-10",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "Swaragnyani",
@@ -6942,7 +6830,7 @@
     "has_classification": true,
     "processing_bucket": "reprocess",
     "first_seen": "2026-06-10",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "tarmopungas",
@@ -6972,7 +6860,7 @@
     "has_classification": true,
     "processing_bucket": "reprocess",
     "first_seen": "2026-06-10",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "ThomasHeap",
@@ -7000,7 +6888,7 @@
     "has_classification": true,
     "processing_bucket": "reprocess",
     "first_seen": "2026-06-10",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "tinuademargaret",
@@ -7030,7 +6918,7 @@
     "has_classification": true,
     "processing_bucket": "reprocess",
     "first_seen": "2026-06-10",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "tinuademargaret",
@@ -7058,7 +6946,7 @@
     "has_classification": true,
     "processing_bucket": "reprocess",
     "first_seen": "2026-06-10",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "tinuademargaret",
@@ -7086,7 +6974,7 @@
     "has_classification": true,
     "processing_bucket": "reprocess",
     "first_seen": "2026-06-10",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "tinycrops",
@@ -7114,7 +7002,7 @@
     "has_classification": true,
     "processing_bucket": "reprocess",
     "first_seen": "2026-06-10",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "tinycrops",
@@ -7144,7 +7032,7 @@
     "has_classification": true,
     "processing_bucket": "reprocess",
     "first_seen": "2026-06-10",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "tom-bbc",
@@ -7179,7 +7067,7 @@
     "has_classification": true,
     "processing_bucket": "reprocess",
     "first_seen": "2026-06-10",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "tom-pollak",
@@ -7207,7 +7095,7 @@
     "has_classification": true,
     "processing_bucket": "reprocess",
     "first_seen": "2026-06-10",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "tuotol",
@@ -7237,7 +7125,7 @@
     "has_classification": true,
     "processing_bucket": "reprocess",
     "first_seen": "2026-06-10",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "Venn1998",
@@ -7268,7 +7156,7 @@
     "has_classification": true,
     "processing_bucket": "reprocess",
     "first_seen": "2026-06-10",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "vminvsky",
@@ -7296,7 +7184,7 @@
     "has_classification": true,
     "processing_bucket": "reprocess",
     "first_seen": "2026-06-10",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "wendlerc",
@@ -7324,7 +7212,7 @@
     "has_classification": true,
     "processing_bucket": "reprocess",
     "first_seen": "2026-06-10",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "williamsnell",
@@ -7352,7 +7240,7 @@
     "has_classification": true,
     "processing_bucket": "reprocess",
     "first_seen": "2026-06-10",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "windsornguyen",
@@ -7380,7 +7268,7 @@
     "has_classification": true,
     "processing_bucket": "reprocess",
     "first_seen": "2026-06-10",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "wj210",
@@ -7408,7 +7296,7 @@
     "has_classification": true,
     "processing_bucket": "reprocess",
     "first_seen": "2026-06-10",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "yus100",
@@ -7438,7 +7326,7 @@
     "has_classification": true,
     "processing_bucket": "reprocess",
     "first_seen": "2026-06-10",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "Yuxiao2234",
@@ -7466,7 +7354,7 @@
     "has_classification": true,
     "processing_bucket": "reprocess",
     "first_seen": "2026-06-10",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "zarnab222-dev",
@@ -7475,7 +7363,7 @@
     "description": null,
     "stars": 0,
     "forks": 0,
-    "last_commit": "2026-11-18",
+    "last_commit": "2026-11-27",
     "archived": false,
     "is_fork": false,
     "language": "Python",
@@ -7488,13 +7376,13 @@
     "classification_reason": "github_dependent",
     "repo_type": "experiment",
     "parent_full_name": null,
-    "content_hash": "b8817786d14b80e6",
+    "content_hash": "04aa76d981d8a82d",
     "manual_override": false,
     "has_metadata": true,
     "has_classification": true,
-    "processing_bucket": "new",
+    "processing_bucket": "reprocess",
     "first_seen": "2026-11-27",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   },
   {
     "owner": "zndx",
@@ -7527,6 +7415,6 @@
     "has_classification": true,
     "processing_bucket": "reprocess",
     "first_seen": "2026-10-13",
-    "last_seen": "2026-11-27"
+    "last_seen": "2026-12-07"
   }
 ]
