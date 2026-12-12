@@ -64,6 +64,7 @@ jobs:
           echo "$HOME/venv/bin" >> "$GITHUB_PATH"
 
       - name: Ensure labels
+        continue-on-error: true   # labels already exist; a transient GitHub 5xx here (11-30 run) must not kill the weekly run
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
