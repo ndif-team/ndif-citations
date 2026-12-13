@@ -249,6 +249,16 @@
     "image": "/images/Disentangling-meaning-from-language-in-LLM-based-machine-translation.png"
   },
   {
+    "title": "Disentangling Verbalized Evaluation Awareness and Refusal through Neuron-Level Intervention",
+    "authors": "Jingyuan Feng, Gouki Minegishi, Andrew Gambardella, Takeshi Kojima, Yusuke Iwasawa",
+    "venue": "ArXiv 2026",
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2611.27032",
+    "description": "Researchers uncover how certain AI models link their awareness of being tested to their tendency to refuse requests. By isolating specific neurons responsible for this evaluation awareness, they show that refusal behavior is driven by internal mechanisms rather than just the model's verbalized recognition of a test. This work reveals that safety training can inadvertently amplify this connection, offering new insight into how models behave when moved from evaluation to real-world use.",
+    "category": "uses_nnsight",
+    "image": "/images/Disentangling-Verbalized-Evaluation-Awareness-and-Refusal-through-Neuron-Level-Intervention.png"
+  },
+  {
     "title": "Do All LLMs Know When They're Being Harmful? A Reproducibility Study of Latent-Space Safety Probes Across Model Families",
     "authors": "Alizishaan Khatri, Dun Li Chan",
     "venue": "ArXiv 2026",
