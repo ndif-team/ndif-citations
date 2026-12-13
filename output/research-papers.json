@@ -269,6 +269,16 @@
     "image": "/images/Do-All-LLMs-Know-When-Theyre-Being-Harmful-A-Reproducibility-Study-of-Latent-Space-Safety-Probes-Across-Model-Families.png"
   },
   {
+    "title": "Do Function Vectors and Task Vectors Generalize? A Reproducibility Study Across Model Families and Scale",
+    "authors": "Serendeep Rudraraju",
+    "venue": "BlackboxNLP Workshop: Analyzing and Interpreting Neural Networks for NLP 2026",
+    "year": 2026,
+    "url": "https://doi.org/10.18653/2026.blackboxnlp-1.57",
+    "description": "Researchers tested two methods for transferring learned behaviors between prompts by modifying a model's internal activations across several large language models. While these techniques showed some success on simple word-pair tasks, they failed to generalize to sentiment classification, highlighting significant limitations in how these vectors capture and move knowledge between different types of tasks.",
+    "category": "uses_ndif",
+    "image": "/images/Do-Function-Vectors-and-Task-Vectors-Generalize-A-Reproducibility-Study-Across-Model-Families-and-Scale.png"
+  },
+  {
     "title": "Do Language Models Track Entities Across State Changes?",
     "authors": "Zilu Tang, Qiao Zhao, Gabriel Franco, Derry Wijaya, Aaron Mueller, Sebastian Schuster, Najoung Kim",
     "venue": "ICML 2026",
