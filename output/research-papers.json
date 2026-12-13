@@ -721,6 +721,16 @@
     "image": "/images/PyHealth-20-A-Comprehensive-Open-Source-Toolkit-for-Accessible-and-Reproducible-Clinical-Deep-Learning.png"
   },
   {
+    "title": "Readable Before Actionable: Causal Tracing of Indirect Prompt Injection",
+    "authors": "Zhe Yu, Wenpeng Xing, Xingxing Yang, Meng Han",
+    "venue": "ArXiv 2026",
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2610.05295",
+    "description": "This work explores how language model agents can be tricked by hidden instructions in external data — a vulnerability known as indirect prompt injection. The researchers investigate whether it's possible to detect when an agent is following such injected commands by looking for a readable \"role signal\" in its internal activations, separate from actually changing its behavior. Using techniques like counterfactual probing and activation patching across different model layers and positions, they find that while a role-related signal can be decoded reliably even when the input changes, actually stopping the agent from acting on malicious instructions requires more nuanced interventions — ones that depend on where and when in the processing steps the edit is made, and how broadly it's applied. The study highlights a key distinction: just because we can read what role the model thinks it's playing doesn't mean we can easily stop it from acting on harmful prompts, especially in longer, more complex interactions. This insight helps clarify why defending against prompt injection is challenging and points to the importance of timing,",
+    "category": "uses_nnsight",
+    "image": "/images/Readable-Before-Actionable-Causal-Tracing-of-Indirect-Prompt-Injection.png"
+  },
+  {
     "title": "Representation as a Bottleneck for Mechanistic Interpretability: The Manifestation Unit Protocol",
     "authors": "Hussein Chouman, Wataru Sasaki, Tomokazu Matsui, Hirohiko Suwa, Keiichi Yasumoto",
     "venue": "ArXiv 2026",
