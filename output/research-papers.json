@@ -219,6 +219,16 @@
     "image": "/images/Demystifying-Entropy-based-Selection-for-Chain-of-Thought-Compression-in-Large-Reasoning-Models.png"
   },
   {
+    "title": "Development of Linear Truth Encodings in Language Models: A Replication Study",
+    "authors": "Mingchuan Zou, Suchir Salhan, Paula J. Buttery",
+    "venue": "BlackboxNLP Workshop: Analyzing and Interpreting Neural Networks for NLP 2026",
+    "year": 2026,
+    "url": "https://doi.org/10.18653/2026.blackboxnlp-1.72",
+    "description": "Researchers investigate whether language models actually track truth or if apparent truth signals are just artifacts of how they are tested. By manipulating how true statements appear together in text, they show that some evidence for truth-tracking disappears, suggesting that standard probing methods can be misleading. Their work clarifies when truth-like representations genuinely emerge in large models and warns against overinterpreting probe results.",
+    "category": "uses_ndif",
+    "image": "/images/Development-of-Linear-Truth-Encodings-in-Language-Models-A-Replication-Study.png"
+  },
+  {
     "title": "DFWe: Efficient Knowledge Distillation of Fine-tuned Whisper Encoder for Speech Emotion Recognition",
     "authors": "Y Ma, X Jiang, J Sang, R Li",
     "venue": "Pattern Recognition 2026",
