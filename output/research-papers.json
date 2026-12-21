@@ -42,7 +42,7 @@
   {
     "title": "ADAG: Automatically Describing Attribution Graphs",
     "authors": "Aryaman Arora, Zhengxuan Wu, Jacob Steinhardt, Sarah Schwettmann",
-    "venue": "ArXiv 2026",
+    "venue": "Third Annual Conference on Language Modeling (COLM 2026)",
     "year": 2026,
     "url": "https://arxiv.org/abs/2604.07615",
     "description": "Researchers have developed a new automated pipeline, ADAG, to explain how language models work by identifying the internal features that contribute to specific outputs. This approach eliminates the need for manual interpretation, instead using attribution profiles and clustering algorithms to quantify the role of each feature. By providing a more transparent understanding of language model computations, ADAG can help uncover and address potential issues, such as biased or harmful outputs.",
@@ -654,6 +654,26 @@
     "image": "/images/Meaning-on-a-Video-Card-Scalable-Lossless-Geometric-Primitives.png"
   },
   {
+    "title": "MIA: Runtime-Reconfigurable Access to Model Internals in LLM Inference Engines",
+    "authors": "Yunhua Fang, Ching-Yun Ko, Sarathkrishna Swaminathan, Tong Zhang, Pin-Yu Chen",
+    "venue": "ArXiv 2026",
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.22967",
+    "description": "MIA is a plugin for the vLLM server that allows developers to monitor and steer the internal workings of large language models during operation without sacrificing speed. By efficiently managing how different requests access and modify model internals in a single batch, it enables real-time intervention at near-native performance. This bridges the gap between high-throughput text generation and the flexible monitoring needed for advanced AI agents.",
+    "category": "referencing",
+    "image": "/images/MIA-Runtime-Reconfigurable-Access-to-Model-Internals-in-LLM-Inference-Engines.png"
+  },
+  {
+    "title": "MINT: Online Monitoring of Model Internals During Distributed LLM Training",
+    "authors": "Sixian Xiong, Nengneng Yu, Yibo Zhao, Wei Wang, Zaoxing Liu",
+    "venue": "ArXiv 2026",
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.29748",
+    "description": "MINT introduces a system that monitors the internal workings of large language models during distributed training without slowing down the process. By identifying brief, recurring windows in the training cycle to move data off the GPU, it can detect subtle faults in specific layers or experts that traditional loss curves often miss. This approach allows operators to catch critical bugs early, long before they impact overall model performance.",
+    "category": "referencing",
+    "image": "/images/MINT-Online-Monitoring-of-Model-Internals-During-Distributed-LLM-Training.png"
+  },
+  {
     "title": "Model Medicine: A Clinical Framework for Understanding, Diagnosing, and Treating AI Models",
     "authors": "Jihoon Jeong",
     "venue": "ArXiv 2026",
@@ -820,6 +840,16 @@
     "description": "Language models often struggle to update information about one person without accidentally changing details about another person who shares the same fact. This research identifies a specific circuit in the model's attention mechanism that causes this \"spillover\" effect and demonstrates how to block it, allowing for precise edits without disrupting unrelated knowledge.",
     "category": "uses_nnsight",
     "image": "/images/Right-Fact-Wrong-Person-Tracing-Shared-Source-Retrieval-Across-Model-Scales-and-Architectures.png"
+  },
+  {
+    "title": "SIEVE: Scalable Interpretability&EValuation Engine",
+    "authors": "Jonathan F. Jao, Victoria R. Li, Yuxin Xie, Edward Sun, Nattaput Namchittai, Andrew Kyle Lampinen",
+    "venue": "ArXiv 2026",
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.24307",
+    "description": "SIEVE is an open-source infrastructure platform designed to make large-scale LLM safety research more efficient. It streamlines the process of auditing models and analyzing their internal behaviors by automating complex compute orchestration, allowing researchers to run extensive safety tests and interpretability studies much faster than previously possible. By providing scalable tools for observability and model probing, SIEVE helps the research community identify and address rare failure modes in widely deployed AI systems.",
+    "category": "referencing",
+    "image": "/images/SIEVE-Scalable-InterpretabilityEValuation-Engine.png"
   },
   {
     "title": "Similar, but why? A Toolkit for Explaining Text Similarity",
