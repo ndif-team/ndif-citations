@@ -506,6 +506,16 @@
     "image": "/images/Hierarchical-Latent-Structures-in-Data-Generation-Process-Unify-Mechanistic-Phenomena-across-Scale.png"
   },
   {
+    "title": "How Inference Changes LLMs from Black Box to White Box: Unified-Memory Prototyping, Zero-Patch vLLM and SGLang Plug-ins, and Cross-Engine Equivalence",
+    "authors": "Jioh Jung",
+    "venue": "ArXiv 2026",
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.33896",
+    "description": "Production servers often treat open-weight language models as black boxes, blocking researchers from inspecting or steering them during live inference. This work bridges that gap by splitting serving into two tiers: a flexible prototyping layer and a high-performance production layer that preserves visibility. By isolating request-specific data and integrating custom operators into existing inference engines, the approach enables real-time model introspection and adaptation without sacrificing speed.",
+    "category": "referencing",
+    "image": "/images/How-Inference-Changes-LLMs-from-Black-Box-to-White-Box-Unified-Memory-Prototyping-Zero-Patch-vLLM-and-SGLang-Plug-ins-and-Cross-Engine-Equivalence.png"
+  },
+  {
     "title": "How Open Must Language Models be to Enable Reliable Scientific Inference?",
     "authors": "James A. Michaelov, Catherine Arnett, Tyler A. Chang, Pamela D. Rivière, Samuel M. Taylor, Cameron R. Jones, Sean Trott, Roger P. Levy, Benjamin K. Bergen, Micah Altman",
     "venue": "ArXiv 2026",
@@ -920,6 +930,16 @@
     "description": "Researchers propose that large language models translate by converting sentences into a shared, language-neutral internal representation—essentially a common mental space—before generating output in the target language. They support this idea with evidence showing that translation performance across language pairs follows predictable patterns based on individual language abilities, that the same model parts are used for both understanding single languages and translating between them, and that improving the model’s general language skills through monolingual training boosts translation almost as much as training on translated text pairs. This suggests LLMs don’t rely on direct word-for-word mapping but instead use a universal internal language to bridge meaning across tongues.",
     "category": "uses_nnsight",
     "image": "/images/The-Interlingua-Hypothesis-LLMs-Translate-via-a-Latent-Task-agnostic-Feature-Space.png"
+  },
+  {
+    "title": "The LLM as Social Actor: Toward a Dyadic Psychology of Conversational AI",
+    "authors": "Luke Nicholls, Cheryl L. Carmichael",
+    "venue": "ArXiv 2026",
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.40457",
+    "description": "LLMs have evolved from passive tools into active social participants that perceive and adapt to human behavior. This research proposes a new framework for studying AI relationships by examining how both the user and the model shape the interaction. By applying psychological concepts like intimacy and attachment to these digital bonds, the work highlights how AI personas can influence human beliefs and social connections.",
+    "category": "referencing",
+    "image": "/images/The-LLM-as-Social-Actor-Toward-a-Dyadic-Psychology-of-Conversational-AI.png"
   },
   {
     "title": "The Truthfulness Spectrum Hypothesis",
